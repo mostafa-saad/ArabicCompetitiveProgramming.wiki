@@ -1,1 +1,1 @@
-Welcome to the ArabicCompetitiveProgramming wiki!
+# مرحبًا بك في ويكي البرمجة التنافسية العربية!
